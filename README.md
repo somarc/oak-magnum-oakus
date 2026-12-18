@@ -62,7 +62,7 @@ Built with [VitePress](https://vitepress.dev/) featuring:
 
 ## Related Projects
 
-- [Oak Chain](https://somarc.github.io/oak-chain-docs/) - Blockchain-native content repository
+- [Oak Chain](https://oakchain.net/) - Blockchain-native content repository
 - [Apache Jackrabbit Oak](https://jackrabbit.apache.org/oak/) - The foundation
 
 ## Contributing
